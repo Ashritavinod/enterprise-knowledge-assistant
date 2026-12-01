@@ -1,5 +1,7 @@
 # MarketMind: Marketing Knowledge Assistant
 
+Complete project documentation: [MarketMind Documentation](docs/marketmind_documentation.md).
+
 A chatbot that answers questions from a company's marketing documents and
 cites the pages it used, plus a customer reviews dataset with an AI agent that
 analyses sentiment, demand and seasonality and recommends what to market at
